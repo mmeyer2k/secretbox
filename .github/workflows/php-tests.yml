@@ -24,7 +24,7 @@ jobs:
         php-version: ${{ matrix.php-version }}
         
     - name: Install Dependencies
-      run: composer require phpunit/phpunit phpstan/phpstan --dev
+      run: composer install --no-interaction --prefer-dist
         
     - name: Run Tests
       run: vendor/bin/phpunit
